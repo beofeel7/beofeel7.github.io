@@ -1,0 +1,1 @@
+{ "on": true, "every": 3, "gap": 180, "first": 3, "firstDay": true, "rewardGap": 90, "cut": 2, "revive": 1 }
